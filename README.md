@@ -219,12 +219,6 @@ study with a few numbers:
 
 The simulations on the price premium and on the sampling error use the generator only.
 
-## The 250 published studies
-
-The article also describes 250 choice-based conjoint studies from the literature. They are not part of this
-archive, which holds the simulations only. The list of the publications behind them can be downloaded with the
-articles on choicery.ai.
-
 ## Findings on the whole error of a choice share
 
 `FINDINGS.md` holds the findings on the whole error of a choice share in full, with their figures in `figures/`:
