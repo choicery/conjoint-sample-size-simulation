@@ -1,7 +1,7 @@
 # Conjoint sample size simulation: data and analysis
 
-Replication files for the simulation studies behind the article "Conjoint analysis sample size calculator" on
-choicery.ai.
+Replication files for the simulation studies behind the article
+[Conjoint analysis sample size calculator](https://choicery.ai/blog/conjoint-sample-size-calculator) on choicery.ai.
 
 The calculator of the article plans two results of a conjoint study. This archive holds the simulations behind both,
 and the scripts that rebuild the numbers of the article from them.
