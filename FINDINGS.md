@@ -153,7 +153,7 @@ In a simulation, every further option per task and every further task per person
 - **Noise in the estimate.** In the earlier simulation, re-estimating the same answers with a different random start moved shares by 1 to 6 percentage points, 2 in the median. Five times as many draws did not reduce this. The noise is part of the shrinking part of the formula.
 - **Sample sizes.** Samples below 50 and above 1,000 people were not simulated, apart from a few check runs. Larger numbers from the formula are extrapolated.
 - **Best-worst and dual-response.** Their factors are measured on product shares in markets without None. In designs with 2.5 or more comparisons per utility they were smaller: 1.3, 1.7 and 1.9. The simulated people answer the worst question and the buy question as carefully as the choice itself. Real respondents may not, so the factors are closer to an upper limit. This matters most for best-worst (Finding 3). The None share itself was less precise than the margin says.
-- **Choice shares only.** This part is about choice shares. The simulation also checked how well individual utilities were recovered, but that does not enter the formula. The price premium has its own simulation (How we calculated this). MaxDiff was not simulated.
+- **Choice shares only.** This part is about choice shares. The simulation also checked how well individual utilities were recovered, but that does not enter the formula. The price premium has its own simulation, described in `README.md`. MaxDiff is not part of this archive.
 
 ## References
 
